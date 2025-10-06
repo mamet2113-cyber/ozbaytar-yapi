@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Özbaytar Yapı</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #333; }
+    header { background: #0a2a5e; color: white; padding: 20px 0; text-align: center; font-size: 24px; font-weight: bold; }
+    nav { background: #1b3b75; display: flex; justify-content: center; }
+    nav a { color: white; text-decoration: none; padding: 14px 20px; display: block; }
+    nav a:hover { background: #274b90; }
+    .hero { background: url('https://images.unsplash.com/photo-1560185008-5d8a427b3f9b?auto=format&fit=crop&w=1950&q=80') center/cover; color: white; text-align: center; padding: 120px 20px; }
+    .hero h1 { font-size: 48px; margin: 0; }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #0a2a5e; border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .service { background: #f3f3f3; padding: 20px; border-radius: 10px; text-align: center; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+    .gallery img { width: 100%; border-radius: 8px; }
+    form { display: flex; flex-direction: column; gap: 10px; }
+    input, textarea { padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 5px; }
+    button { background: #0a2a5e; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #1b3b75; }
+    footer { background: #0a2a5e; color: white; text-align: center; padding: 15px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>Özbaytar Yapı</header>
+  <nav>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Kalite, Güven ve Estetik</h1>
+    <p>Profesyonel PVC, Alüminyum Korkuluk, Duşakabin ve Cam Balkon Hizmetleri</p>
+  </div>
+
+  <section id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p>Özbaytar Yapı, yılların verdiği tecrübe ile PVC doğrama, alüminyum korkuluk, duşakabin ve cam balkon sistemlerinde profesyonel çözümler sunar. Kaliteli işçilik, zamanında teslimat ve müşteri memnuniyeti en büyük önceliğimizdir.</p>
+  </section>
+
+  <section id="hizmetler">
+    <h2>Hizmetlerimiz</h2>
+    <div class="services">
+      <div class="service"><h3>PVC Doğrama</h3><p>Isı ve ses yalıtımında üstün performans.</p></div>
+      <div class="service"><h3>Alüminyum Korkuluk</h3><p>Dayanıklı, modern ve estetik çözümler.</p></div>
+      <div class="service"><h3>Duşakabin Sistemleri</h3><p>Şık, kullanışlı ve uzun ömürlü duş çözümleri.</p></div>
+      <div class="service"><h3>Cam Balkon</h3><p>Manzaranızdan ödün vermeden konfor.</p></div>
+    </div>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1600607689366-3d31f05b8f49?auto=format&fit=crop&w=800&q=60" alt="PVC" />
+      <img src="https://images.unsplash.com/photo-1560184897-67f4f39a5e3b?auto=format&fit=crop&w=800&q=60" alt="Korkuluk" />
+      <img src="https://images.unsplash.com/photo-1600607689365-91f62a382b6a?auto=format&fit=crop&w=800&q=60" alt="Cam Balkon" />
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <form action="https://formspree.io/f/mwkawjkw" method="POST">
+      <input type="text" name="name" placeholder="Adınız Soyadınız" required />
+      <input type="email" name="email" placeholder="E-posta Adresiniz" required />
+      <textarea name="message" rows="5" placeholder="Mesajınız"></textarea>
+      <button type="submit">Gönder</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Özbaytar Yapı. Tüm Hakları Saklıdır.</p>
+  </footer>
+</body>
+</html>
